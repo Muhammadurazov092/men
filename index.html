@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111111"><title>ROYAL MEN — Erkaklar modasi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css"><link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <div class="announcement">YANGI MAVSUM — 500 000 SO‘MDAN BOSHLAB BEPUL YETKAZIB BERISH</div>
+  <header class="site-header">
+    <a class="brand" href="index.html">ROYAL<span>MEN</span><small>EST. 2026</small></a>
+    <button class="mobile-menu" id="mobileMenu" aria-label="Menyuni ochish">☰</button>
+    <nav id="mainNav"><a href="#collection">Kolleksiya</a><a href="products.html">Katalog</a><a href="#story">Brend haqida</a><a href="#contact">Aloqa</a></nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Qidirish">⌕</button>
+      <a class="icon-btn" href="wishlist.html" aria-label="Sevimlilar">♡ <sup id="wishCount">0</sup></a>
+      <a class="icon-btn bag-link" href="cart.html" aria-label="Savat">▢ <sup id="cartCount">0</sup></a>
+      <a class="account-link" href="login.html">Kirish</a>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel"><input id="globalSearch" placeholder="Mahsulot nomini kiriting..."><button id="searchGo">Qidirish</button></div>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">2026 / YANGI KOLLEKSIYA</p><h1>Uslub — bu<br><em>munosabat.</em></h1><p>Har bir detalda ishonch. Har bir ko‘rinishda xarakter.</p><a class="btn btn-light" href="products.html">Kolleksiyani ko‘rish <span>↗</span></a></div>
+      <div class="hero-note">TIMELESS<br>BY DESIGN</div>
+    </section>
+    <section class="category-strip section-wrap" id="collection">
+      <div class="section-heading"><div><p class="eyebrow">SIZNING USLUBINGIZ</p><h2>Kategoriyalar</h2></div><a class="text-link" href="products.html">Barchasini ko‘rish ↗</a></div>
+      <div class="category-grid">
+        <a class="category-tile cat-one" href="products.html?category=Ko‘ylaklar"><span>01 / CLASSIC</span><b>Ko‘ylaklar</b></a>
+        <a class="category-tile cat-two" href="products.html?category=Kostyumlar"><span>02 / FORMAL</span><b>Kostyumlar</b></a>
+        <a class="category-tile cat-three" href="products.html?category=Kurtkalar"><span>03 / OUTERWEAR</span><b>Ustki kiyimlar</b></a>
+        <a class="category-tile cat-four" href="products.html?category=Oyoq kiyimlar"><span>04 / FOOTWEAR</span><b>Oyoq kiyimlar</b></a>
+      </div>
+    </section>
+    <section class="section-wrap products-section">
+      <div class="section-heading"><div><p class="eyebrow">TANLANGAN MAHSULOTLAR</p><h2>Eng ko‘p tanlanganlar</h2></div><a class="text-link" href="products.html">Katalogga o‘tish ↗</a></div>
+      <div class="product-grid" id="featuredProducts"></div>
+    </section>
+    <section class="editorial" id="story"><div class="editorial-image"></div><div class="editorial-copy"><p class="eyebrow">ROYAL MEN MANIFESTO</p><h2>Kamroq, ammo<br><em>mukammalroq.</em></h2><p>Biz kundalik hayot uchun puxta tanlangan, uzoq vaqt dolzarbligini yo‘qotmaydigan erkaklar garderobini taklif qilamiz. Sifat, qulaylik va sodda estetika — bizning asosiy mezonimiz.</p><a class="text-link" href="products.html">Bizning tanlovimiz ↗</a></div></section>
+    <section class="benefits section-wrap"><div><span>01</span><b>Puxta tanlov</b><p>Har bir detalga e’tibor.</p></div><div><span>02</span><b>Qulay yetkazish</b><p>O‘zbekiston bo‘ylab buyurtma.</p></div><div><span>03</span><b>Oson qaytarish</b><p>Yordam jamoamiz doim aloqada.</p></div></section>
+  </main>
+  <footer id="contact"><div class="footer-top"><a class="brand brand-footer" href="index.html">ROYAL<span>MEN</span><small>EST. 2026</small></a><p>Erkaklar garderobining yangi talqini.</p><div><b>ALOQA</b><a href="tel:+998900000000">+998 90 000 00 00</a><a href="mailto:hello@royalmen.uz">hello@royalmen.uz</a></div><div><b>BO‘LIMLAR</b><a href="products.html">Katalog</a><a href="orders.html">Buyurtmalarim</a><a href="profile.html">Shaxsiy kabinet</a></div></div><div class="footer-bottom"><span>© 2026 ROYAL MEN. Barcha huquqlar himoyalangan.</span><span>MADE FOR YOUR EVERYDAY</span></div></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/products.js"></script><script src="js/storage.js"></script><script src="js/app.js"></script>
+</body></html>
